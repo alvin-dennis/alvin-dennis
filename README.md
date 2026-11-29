@@ -122,15 +122,15 @@ const aboutme = {
 <!--START_SECTION:waka-->
 
 ```txt
-From: 09 May 2024 - To: 27 November 2026
+From: 09 May 2024 - To: 28 November 2026
 
-Total Time: 1,950 hrs 33 mins
+Total Time: 1,954 hrs 38 mins
 
-TypeScript           1,327 hrs 1 min       ████████████████▓░░░░░░░░   67.31 %
-JavaScript           125 hrs 54 mins       █▓░░░░░░░░░░░░░░░░░░░░░░░   06.39 %
-Markdown             106 hrs 55 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.42 %
-JSON                 69 hrs 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 %
-Python               56 hrs 54 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.89 %
+TypeScript           1,329 hrs 42 mins     ████████████████▓░░░░░░░░   67.30 %
+JavaScript           125 hrs 56 mins       █▓░░░░░░░░░░░░░░░░░░░░░░░   06.37 %
+Markdown             107 hrs 33 mins       █▒░░░░░░░░░░░░░░░░░░░░░░░   05.44 %
+JSON                 69 hrs 54 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 %
+Python               56 hrs 54 mins        ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.88 %
 ```
 
 <!--END_SECTION:waka-->
