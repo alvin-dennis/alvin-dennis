@@ -122,7 +122,7 @@ const aboutme = {
 <!--START_SECTION:waka-->
 
 ```txt
-From: 09 May 2024 - To: 05 December 2026
+From: 09 May 2024 - To: 06 December 2026
 
 Total Time: 1,977 hrs 9 mins
 
